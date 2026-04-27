@@ -3,6 +3,8 @@ from . import models
 from .database import engine
 from .routers import courses, users, auth, social
 
+import utils.transport
+import utils.session
 # Create the database tables
 models.Base.metadata.create_all(bind=engine)
 
